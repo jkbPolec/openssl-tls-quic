@@ -1,0 +1,14 @@
+# Normalize line endings
+* text=auto
+
+# Shell scripts must use LF on all platforms
+*.sh text eol=lf
+
+# C++ source files
+*.cpp text eol=lf
+*.hpp text eol=lf
+
+# Config/Makefile
+Makefile text eol=lf
+*.cnf text eol=lf
+*.md text eol=lf

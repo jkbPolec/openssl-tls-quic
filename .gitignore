@@ -1,0 +1,18 @@
+# Compiled binaries
+tls_server
+tls_client
+quic_client
+quic_server
+
+# Generated certificate files (sensitive key material)
+certs/*.key
+certs/*.csr
+certs/*.crt
+certs/index.txt
+certs/index.txt.attr
+certs/serial
+certs/.rand
+
+# Build artifacts
+*.o
+*.a
